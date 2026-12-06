@@ -1,6 +1,8 @@
 # Numerical Resolution of the 2D Wave Equation
 
-Numerical Methods Project — Sorbonne Université (LU3ME104)
+Numerical Methods Project — Sorbonne Université (2025)
+
+Licence 3
 
 ## Objective
 
